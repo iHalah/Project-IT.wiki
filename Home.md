@@ -63,3 +63,15 @@ Test Case:
 * Expected Results: player must not log into the web page, the username is already exists 
 * Actual Results: As Expected
 * Pass/Fail: Pass
+
+3. 
+* Test Scenario: Check player Login with empty Data.
+* Test Steps: 
+> Go to site signup.html ->
+> Nothing was written
+> Click sign up
+
+* Test Data: Username =   Password = 
+* Expected Results: The player must not log into the web page, because the register button is disabled 
+* Actual Results: As Expected
+* Pass/Fail: Pass
