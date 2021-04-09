@@ -31,8 +31,7 @@ This section displays the web pages designed for this project.
 
 ## User Interaction
 
-![flow chart](https://github.com/iHalah/Project-IT/blob/main/wiki_images/Blank%20diagram.png)
-
+![Flow chart](https://github.com/iHalah/Project-IT/blob/main/wiki_images/Blank%20diagram-2.png)
 
 ## Web application testing
 
